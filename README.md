@@ -1,3 +1,11 @@
+## Corne: eight-layer QWERTY keymap
+
+![Eight-layer Corne QWERTY layout](docs/eight-layer-layout.svg)
+
+On dual-role keys, tap the top action or hold for the bottom action. A dash is transparent and falls through to the next active layer. Mouse includes pointer movement, scrolling and three mouse buttons. Symbols assume a US keyboard layout in the operating system.
+
+Hold the left outer thumb for Media and use BT 0–4 to select a Bluetooth profile. The OLED power toggle is not assigned. Changes saved with ZMK Studio can override these firmware defaults; restore stock settings in Studio when you want the firmware keymap to take effect.
+
 # Introdução
 
 Para ter um bom entendimento da plataforma ZMK e tudo o que ela pode oferecer é interessante ler a documentação completa no site do [ZMK](https://zmk.dev/docs/user-setup).

@@ -2,10 +2,18 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: main
       import: app/west.yml
+    - name: zmk-nice-oled
+      remote: mctechnology17
+      revision: ad9ee0e5a50e43c7ead4daafaf5a312ca3bb483c
+    - name: zmk-peripheral-status-sync
+      remote: mctechnology17
+      revision: f497841e527a2517929ed0afb2aae812b8e0dbca
   self:
     path: config
