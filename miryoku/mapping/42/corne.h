@@ -1,11 +1,7 @@
 // Corne mapping based on Miryoku by Manna Harbour
 #if !defined(MIRYOKU_LAYOUTMAPPING_CORNE)
 #define XXX &none
-#if defined(CONFIG_ZMK_STUDIO)
 #define MIRYOKU_STUDIO_UNLOCK &studio_unlock
-#else
-#define MIRYOKU_STUDIO_UNLOCK &none
-#endif
 #define MIRYOKU_LAYOUTMAPPING_CORNE( \
  K00,K01,K02,K03,K04, K05,K06,K07,K08,K09, \
  K10,K11,K12,K13,K14, K15,K16,K17,K18,K19, \
