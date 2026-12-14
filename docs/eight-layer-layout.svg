@@ -1,0 +1,702 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600">
+<rect width="2400" height="1600" fill="white"/><style>text{font-family:Arial,sans-serif;fill:#172433}.title{font-size:30px;font-weight:bold}.key{fill:#f3f5f7;stroke:#9daab6;stroke-width:1.5}.label{font-size:13px;text-anchor:middle}.head{font-size:35px;font-weight:bold}.note{font-size:20px}</style>
+<text x="40" y="52" class="head">Corne · eight-layer QWERTY layout</text>
+<text x="40" y="83" class="note">Tap / Hold on dual-role keys · — = transparent (uses a lower layer) · US keyboard layout</text>
+<text x="40" y="138" class="title">Base</text>
+<rect class="key" x="40" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="189">Esc</text>
+<rect class="key" x="119" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="189">Q</text>
+<rect class="key" x="198" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="189">W</text>
+<rect class="key" x="277" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="189">E</text>
+<rect class="key" x="356" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="189">R</text>
+<rect class="key" x="435" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="189">T</text>
+<rect class="key" x="578" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="189">Y</text>
+<rect class="key" x="657" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="189">U</text>
+<rect class="key" x="736" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="189">I</text>
+<rect class="key" x="815" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="189">O</text>
+<rect class="key" x="894" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="189">P</text>
+<rect class="key" x="973" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="189">Bksp</text>
+<rect class="key" x="40" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="257">Tab</text>
+<rect class="key" x="119" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="249">A</text>
+<text class="label" x="156" y="267">Win</text>
+<rect class="key" x="198" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="249">S</text>
+<text class="label" x="235" y="267">Alt</text>
+<rect class="key" x="277" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="249">D</text>
+<text class="label" x="314" y="267">Ctrl</text>
+<rect class="key" x="356" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="249">F</text>
+<text class="label" x="393" y="267">Shift</text>
+<rect class="key" x="435" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="257">G</text>
+<rect class="key" x="578" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="257">H</text>
+<rect class="key" x="657" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="249">J</text>
+<text class="label" x="694" y="267">Shift</text>
+<rect class="key" x="736" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="249">K</text>
+<text class="label" x="773" y="267">Ctrl</text>
+<rect class="key" x="815" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="249">L</text>
+<text class="label" x="852" y="267">Alt</text>
+<rect class="key" x="894" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="249">&#x27;</text>
+<text class="label" x="931" y="267">Win</text>
+<rect class="key" x="973" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="257">&#x27;</text>
+<rect class="key" x="40" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="325">Ctrl</text>
+<rect class="key" x="119" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="317">Z</text>
+<text class="label" x="156" y="335">Button</text>
+<rect class="key" x="198" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="325">X</text>
+<rect class="key" x="277" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="325">C</text>
+<rect class="key" x="356" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="325">V</text>
+<rect class="key" x="435" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="325">B</text>
+<rect class="key" x="578" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="325">N</text>
+<rect class="key" x="657" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="325">M</text>
+<rect class="key" x="736" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="325">,</text>
+<rect class="key" x="815" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="317">.</text>
+<text class="label" x="852" y="335">AltGr</text>
+<rect class="key" x="894" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="317">/</text>
+<text class="label" x="931" y="335">Button</text>
+<rect class="key" x="973" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="325">Enter</text>
+<rect class="key" x="277" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="391">Esc</text>
+<text class="label" x="314" y="409">Media</text>
+<rect class="key" x="356" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="391">Space</text>
+<text class="label" x="393" y="409">Nav</text>
+<rect class="key" x="435" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="391">Tab</text>
+<text class="label" x="472" y="409">Mouse</text>
+<rect class="key" x="578" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="391">Enter</text>
+<text class="label" x="615" y="409">Sym</text>
+<rect class="key" x="657" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="391">Bksp</text>
+<text class="label" x="694" y="409">Num</text>
+<rect class="key" x="736" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="391">Del</text>
+<text class="label" x="773" y="409">Fun</text>
+<text x="1230" y="138" class="title">Button</text>
+<rect class="key" x="1230" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="189">—</text>
+<rect class="key" x="1309" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="189">Undo</text>
+<rect class="key" x="1388" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="189">Cut</text>
+<rect class="key" x="1467" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="189">Copy</text>
+<rect class="key" x="1546" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="189">Paste</text>
+<rect class="key" x="1625" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="189">Redo</text>
+<rect class="key" x="1768" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="189">Redo</text>
+<rect class="key" x="1847" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="189">Paste</text>
+<rect class="key" x="1926" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="189">Copy</text>
+<rect class="key" x="2005" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="189">Cut</text>
+<rect class="key" x="2084" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="189">Undo</text>
+<rect class="key" x="2163" y="155" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="189">Del</text>
+<rect class="key" x="1230" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="257">—</text>
+<rect class="key" x="1309" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="257">L Win</text>
+<rect class="key" x="1388" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="257">L Alt</text>
+<rect class="key" x="1467" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="257">L Ctrl</text>
+<rect class="key" x="1546" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="257">L Shift</text>
+<rect class="key" x="1625" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="257">—</text>
+<rect class="key" x="1768" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="257">—</text>
+<rect class="key" x="1847" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="257">L Shift</text>
+<rect class="key" x="1926" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="257">L Ctrl</text>
+<rect class="key" x="2005" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="257">L Alt</text>
+<rect class="key" x="2084" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="257">L Win</text>
+<rect class="key" x="2163" y="223" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="257">—</text>
+<rect class="key" x="1230" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="325">—</text>
+<rect class="key" x="1309" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="325">Undo</text>
+<rect class="key" x="1388" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="325">Cut</text>
+<rect class="key" x="1467" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="325">Copy</text>
+<rect class="key" x="1546" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="325">Paste</text>
+<rect class="key" x="1625" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="325">Redo</text>
+<rect class="key" x="1768" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="325">Redo</text>
+<rect class="key" x="1847" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="325">Paste</text>
+<rect class="key" x="1926" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="325">Copy</text>
+<rect class="key" x="2005" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="325">Cut</text>
+<rect class="key" x="2084" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="325">Undo</text>
+<rect class="key" x="2163" y="291" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="325">—</text>
+<rect class="key" x="1467" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="399">Middle click</text>
+<rect class="key" x="1546" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="399">Left click</text>
+<rect class="key" x="1625" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="399">Right click</text>
+<rect class="key" x="1768" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="399">Right click</text>
+<rect class="key" x="1847" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="399">Left click</text>
+<rect class="key" x="1926" y="365" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="399">Middle click</text>
+<text x="40" y="503" class="title">Mouse</text>
+<rect class="key" x="40" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="554">Tab</text>
+<rect class="key" x="119" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="554">Boot</text>
+<rect class="key" x="198" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="554">—</text>
+<rect class="key" x="277" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="554">—</text>
+<rect class="key" x="356" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="554">Base</text>
+<rect class="key" x="435" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="554">—</text>
+<rect class="key" x="578" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="554">Redo</text>
+<rect class="key" x="657" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="554">Paste</text>
+<rect class="key" x="736" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="554">Copy</text>
+<rect class="key" x="815" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="554">Cut</text>
+<rect class="key" x="894" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="554">Undo</text>
+<rect class="key" x="973" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="554">—</text>
+<rect class="key" x="40" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="622">L Ctrl</text>
+<rect class="key" x="119" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="622">L Win</text>
+<rect class="key" x="198" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="622">L Alt</text>
+<rect class="key" x="277" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="622">L Ctrl</text>
+<rect class="key" x="356" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="622">L Shift</text>
+<rect class="key" x="435" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="622">—</text>
+<rect class="key" x="578" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="622">—</text>
+<rect class="key" x="657" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="622">Move left</text>
+<rect class="key" x="736" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="622">Move down</text>
+<rect class="key" x="815" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="622">Move up</text>
+<rect class="key" x="894" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="622">Move right</text>
+<rect class="key" x="973" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="622">—</text>
+<rect class="key" x="40" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="690">L Shift</text>
+<rect class="key" x="119" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="690">—</text>
+<rect class="key" x="198" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="690">R Alt</text>
+<rect class="key" x="277" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="690">Sym</text>
+<rect class="key" x="356" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="690">Mouse</text>
+<rect class="key" x="435" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="690">—</text>
+<rect class="key" x="578" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="690">—</text>
+<rect class="key" x="657" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="690">Scroll left</text>
+<rect class="key" x="736" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="690">Scroll down</text>
+<rect class="key" x="815" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="690">Scroll up</text>
+<rect class="key" x="894" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="690">Scroll right</text>
+<rect class="key" x="973" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="690">—</text>
+<rect class="key" x="277" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="764">—</text>
+<rect class="key" x="356" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="764">—</text>
+<rect class="key" x="435" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="764">—</text>
+<rect class="key" x="578" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="764">Left click</text>
+<rect class="key" x="657" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="764">Right click</text>
+<rect class="key" x="736" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="764">Middle click</text>
+<text x="1230" y="503" class="title">Nav</text>
+<rect class="key" x="1230" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="554">—</text>
+<rect class="key" x="1309" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="554">Boot</text>
+<rect class="key" x="1388" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="554">—</text>
+<rect class="key" x="1467" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="554">—</text>
+<rect class="key" x="1546" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="554">Base</text>
+<rect class="key" x="1625" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="554">—</text>
+<rect class="key" x="1768" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="554">Redo</text>
+<rect class="key" x="1847" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="554">Paste</text>
+<rect class="key" x="1926" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="554">Copy</text>
+<rect class="key" x="2005" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="554">Cut</text>
+<rect class="key" x="2084" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="554">Undo</text>
+<rect class="key" x="2163" y="520" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="554">Bksp</text>
+<rect class="key" x="1230" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="622">L Ctrl</text>
+<rect class="key" x="1309" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="622">L Win</text>
+<rect class="key" x="1388" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="622">L Alt</text>
+<rect class="key" x="1467" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="622">L Ctrl</text>
+<rect class="key" x="1546" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="622">L Shift</text>
+<rect class="key" x="1625" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="622">—</text>
+<rect class="key" x="1768" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="622">Caps Word</text>
+<rect class="key" x="1847" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="622">Left</text>
+<rect class="key" x="1926" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="622">Down</text>
+<rect class="key" x="2005" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="622">Up</text>
+<rect class="key" x="2084" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="622">Right</text>
+<rect class="key" x="2163" y="588" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="622">=</text>
+<rect class="key" x="1230" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="690">—</text>
+<rect class="key" x="1309" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="690">—</text>
+<rect class="key" x="1388" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="690">R Alt</text>
+<rect class="key" x="1467" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="690">Num</text>
+<rect class="key" x="1546" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="690">Nav</text>
+<rect class="key" x="1625" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="690">—</text>
+<rect class="key" x="1768" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="690">Insert</text>
+<rect class="key" x="1847" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="690">Home</text>
+<rect class="key" x="1926" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="690">PgDn</text>
+<rect class="key" x="2005" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="690">PgUp</text>
+<rect class="key" x="2084" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="690">End</text>
+<rect class="key" x="2163" y="656" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="690">R Shift</text>
+<rect class="key" x="1467" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="764">—</text>
+<rect class="key" x="1546" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="764">—</text>
+<rect class="key" x="1625" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="764">—</text>
+<rect class="key" x="1768" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="764">Enter</text>
+<rect class="key" x="1847" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="764">Bksp</text>
+<rect class="key" x="1926" y="730" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="764">Del</text>
+<text x="40" y="868" class="title">Media</text>
+<rect class="key" x="40" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="919">—</text>
+<rect class="key" x="119" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="919">Boot</text>
+<rect class="key" x="198" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="919">—</text>
+<rect class="key" x="277" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="919">—</text>
+<rect class="key" x="356" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="919">Base</text>
+<rect class="key" x="435" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="919">—</text>
+<rect class="key" x="578" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="919">BT 0</text>
+<rect class="key" x="657" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="919">BT 1</text>
+<rect class="key" x="736" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="919">BT 2</text>
+<rect class="key" x="815" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="919">BT 3</text>
+<rect class="key" x="894" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="919">BT 4</text>
+<rect class="key" x="973" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="919">—</text>
+<rect class="key" x="40" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="987">—</text>
+<rect class="key" x="119" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="987">L Win</text>
+<rect class="key" x="198" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="987">L Alt</text>
+<rect class="key" x="277" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="987">L Ctrl</text>
+<rect class="key" x="356" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="987">L Shift</text>
+<rect class="key" x="435" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="987">—</text>
+<rect class="key" x="578" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="987">—</text>
+<rect class="key" x="657" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="987">Prev</text>
+<rect class="key" x="736" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="987">Vol -</text>
+<rect class="key" x="815" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="987">Vol +</text>
+<rect class="key" x="894" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="987">Next</text>
+<rect class="key" x="973" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="987">—</text>
+<rect class="key" x="40" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="1055">—</text>
+<rect class="key" x="119" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="1055">—</text>
+<rect class="key" x="198" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="1055">R Alt</text>
+<rect class="key" x="277" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="1055">Fun</text>
+<rect class="key" x="356" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="1055">Media</text>
+<rect class="key" x="435" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="1055">—</text>
+<rect class="key" x="578" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="1055">Output</text>
+<rect class="key" x="657" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="1055">BT 0</text>
+<rect class="key" x="736" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="1055">BT 1</text>
+<rect class="key" x="815" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="1055">BT 2</text>
+<rect class="key" x="894" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="1055">BT 3</text>
+<rect class="key" x="973" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="1055">BT 4</text>
+<rect class="key" x="277" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="1129">—</text>
+<rect class="key" x="356" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="1129">—</text>
+<rect class="key" x="435" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="1129">—</text>
+<rect class="key" x="578" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="1129">Stop</text>
+<rect class="key" x="657" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="1129">Play/Pause</text>
+<rect class="key" x="736" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="1129">Mute</text>
+<text x="1230" y="868" class="title">Sym</text>
+<rect class="key" x="1230" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="919">—</text>
+<rect class="key" x="1309" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="919">{</text>
+<rect class="key" x="1388" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="919">&amp;</text>
+<rect class="key" x="1467" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="919">*</text>
+<rect class="key" x="1546" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="919">(</text>
+<rect class="key" x="1625" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="919">}</text>
+<rect class="key" x="1768" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="919">—</text>
+<rect class="key" x="1847" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="919">Base</text>
+<rect class="key" x="1926" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="919">—</text>
+<rect class="key" x="2005" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="919">—</text>
+<rect class="key" x="2084" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="919">Boot</text>
+<rect class="key" x="2163" y="885" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="919">—</text>
+<rect class="key" x="1230" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="987">—</text>
+<rect class="key" x="1309" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="987">:</text>
+<rect class="key" x="1388" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="987">$</text>
+<rect class="key" x="1467" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="987">%</text>
+<rect class="key" x="1546" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="987">^</text>
+<rect class="key" x="1625" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="987">+</text>
+<rect class="key" x="1768" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="987">—</text>
+<rect class="key" x="1847" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="987">L Shift</text>
+<rect class="key" x="1926" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="987">L Ctrl</text>
+<rect class="key" x="2005" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="987">L Alt</text>
+<rect class="key" x="2084" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="987">L Win</text>
+<rect class="key" x="2163" y="953" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="987">—</text>
+<rect class="key" x="1230" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="1055">—</text>
+<rect class="key" x="1309" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="1055">Tilde</text>
+<rect class="key" x="1388" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="1055">!</text>
+<rect class="key" x="1467" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="1055">@</text>
+<rect class="key" x="1546" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="1055">#</text>
+<rect class="key" x="1625" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="1055">Pipe</text>
+<rect class="key" x="1768" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="1055">—</text>
+<rect class="key" x="1847" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="1055">Sym</text>
+<rect class="key" x="1926" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="1055">Mouse</text>
+<rect class="key" x="2005" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="1055">R Alt</text>
+<rect class="key" x="2084" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="1055">—</text>
+<rect class="key" x="2163" y="1021" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="1055">—</text>
+<rect class="key" x="1467" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="1129">(</text>
+<rect class="key" x="1546" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="1129">)</text>
+<rect class="key" x="1625" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="1129">_</text>
+<rect class="key" x="1768" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="1129">—</text>
+<rect class="key" x="1847" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="1129">—</text>
+<rect class="key" x="1926" y="1095" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="1129">—</text>
+<text x="40" y="1233" class="title">Num</text>
+<rect class="key" x="40" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="1284">—</text>
+<rect class="key" x="119" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="1284">[</text>
+<rect class="key" x="198" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="1284">7</text>
+<rect class="key" x="277" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="1284">8</text>
+<rect class="key" x="356" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="1284">9</text>
+<rect class="key" x="435" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="1284">]</text>
+<rect class="key" x="578" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="1284">—</text>
+<rect class="key" x="657" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="1284">Base</text>
+<rect class="key" x="736" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="1284">—</text>
+<rect class="key" x="815" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="1284">—</text>
+<rect class="key" x="894" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="1284">Boot</text>
+<rect class="key" x="973" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="1284">—</text>
+<rect class="key" x="40" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="1352">—</text>
+<rect class="key" x="119" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="1352">;</text>
+<rect class="key" x="198" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="1352">4</text>
+<rect class="key" x="277" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="1352">5</text>
+<rect class="key" x="356" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="1352">6</text>
+<rect class="key" x="435" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="1352">=</text>
+<rect class="key" x="578" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="1352">—</text>
+<rect class="key" x="657" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="1352">L Shift</text>
+<rect class="key" x="736" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="1352">L Ctrl</text>
+<rect class="key" x="815" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="1352">L Alt</text>
+<rect class="key" x="894" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="1352">L Win</text>
+<rect class="key" x="973" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="1352">—</text>
+<rect class="key" x="40" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="77" y="1420">—</text>
+<rect class="key" x="119" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="156" y="1420">`</text>
+<rect class="key" x="198" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="235" y="1420">1</text>
+<rect class="key" x="277" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="1420">2</text>
+<rect class="key" x="356" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="1420">3</text>
+<rect class="key" x="435" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="1420">Backslash</text>
+<rect class="key" x="578" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="1420">—</text>
+<rect class="key" x="657" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="1420">Num</text>
+<rect class="key" x="736" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="1420">Nav</text>
+<rect class="key" x="815" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="852" y="1420">R Alt</text>
+<rect class="key" x="894" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="931" y="1420">—</text>
+<rect class="key" x="973" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1010" y="1420">—</text>
+<rect class="key" x="277" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="314" y="1494">.</text>
+<rect class="key" x="356" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="393" y="1494">0</text>
+<rect class="key" x="435" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="472" y="1494">-</text>
+<rect class="key" x="578" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="615" y="1494">—</text>
+<rect class="key" x="657" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="694" y="1494">—</text>
+<rect class="key" x="736" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="773" y="1494">—</text>
+<text x="1230" y="1233" class="title">Fun</text>
+<rect class="key" x="1230" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="1284">—</text>
+<rect class="key" x="1309" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="1284">F12</text>
+<rect class="key" x="1388" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="1284">F7</text>
+<rect class="key" x="1467" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="1284">F8</text>
+<rect class="key" x="1546" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="1284">F9</text>
+<rect class="key" x="1625" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="1284">PrtSc</text>
+<rect class="key" x="1768" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="1284">—</text>
+<rect class="key" x="1847" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="1284">Base</text>
+<rect class="key" x="1926" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="1284">—</text>
+<rect class="key" x="2005" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="1284">—</text>
+<rect class="key" x="2084" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="1284">Boot</text>
+<rect class="key" x="2163" y="1250" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="1284">—</text>
+<rect class="key" x="1230" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="1352">—</text>
+<rect class="key" x="1309" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="1352">F11</text>
+<rect class="key" x="1388" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="1352">F4</text>
+<rect class="key" x="1467" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="1352">F5</text>
+<rect class="key" x="1546" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="1352">F6</text>
+<rect class="key" x="1625" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="1352">ScrLock</text>
+<rect class="key" x="1768" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="1352">—</text>
+<rect class="key" x="1847" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="1352">L Shift</text>
+<rect class="key" x="1926" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="1352">L Ctrl</text>
+<rect class="key" x="2005" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="1352">L Alt</text>
+<rect class="key" x="2084" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="1352">L Win</text>
+<rect class="key" x="2163" y="1318" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="1352">—</text>
+<rect class="key" x="1230" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1267" y="1420">—</text>
+<rect class="key" x="1309" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1346" y="1420">F10</text>
+<rect class="key" x="1388" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1425" y="1420">F1</text>
+<rect class="key" x="1467" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="1420">F2</text>
+<rect class="key" x="1546" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="1420">F3</text>
+<rect class="key" x="1625" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="1420">Pause</text>
+<rect class="key" x="1768" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="1420">—</text>
+<rect class="key" x="1847" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="1420">Fun</text>
+<rect class="key" x="1926" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="1420">Media</text>
+<rect class="key" x="2005" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="2042" y="1420">R Alt</text>
+<rect class="key" x="2084" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="2121" y="1420">—</text>
+<rect class="key" x="2163" y="1386" rx="5" width="74" height="60"/>
+<text class="label" x="2200" y="1420">—</text>
+<rect class="key" x="1467" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="1504" y="1494">App</text>
+<rect class="key" x="1546" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="1583" y="1494">Space</text>
+<rect class="key" x="1625" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="1662" y="1494">Tab</text>
+<rect class="key" x="1768" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="1805" y="1494">—</text>
+<rect class="key" x="1847" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="1884" y="1494">—</text>
+<rect class="key" x="1926" y="1460" rx="5" width="74" height="60"/>
+<text class="label" x="1963" y="1494">—</text>
+</svg>
