@@ -4,3 +4,14 @@
 #include "../miryoku/custom_config.h"
 #include "../miryoku/mapping/42/corne.h"
 #include "../miryoku/miryoku.dtsi"
+
+/ {
+  macros {
+    recover_power_on: recover_power_on {
+      compatible = "zmk,behavior-macro";
+      #binding-cells = <0>;
+      wait-ms = <0>;
+      bindings = <&ext_power EP_ON>;
+    };
+  };
+};
